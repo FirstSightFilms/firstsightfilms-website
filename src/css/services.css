@@ -145,6 +145,45 @@
   }
 }
 
+/* Big stat strip (event page hero, 3 stats): left accent rule per stat, numbers ~2x the base size */
+.credibility-grid--big {
+  gap: 3rem;
+}
+
+.credibility-grid--big .credibility-item {
+  text-align: left;
+  border-left: 3px solid var(--color-accent);
+  padding-left: 1rem;
+}
+
+.credibility-grid--big .credibility-number {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+}
+
+.credibility-grid--big .credibility-label {
+  font-size: 0.75rem;
+}
+
+@media (max-width: 768px) {
+  .credibility-grid--big {
+    display: grid;
+    grid-template-columns: repeat(3, auto);
+    justify-content: center;
+    gap: 1.5rem;
+  }
+
+  .credibility-grid--big .credibility-number {
+    font-size: 2rem;
+  }
+
+  .credibility-grid--big .credibility-label {
+    font-size: 0.75rem;
+  }
+}
+
 /* Process Section */
 .process-intro {
   text-align: center;
