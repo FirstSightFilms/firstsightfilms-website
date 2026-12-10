@@ -2,7 +2,7 @@
   "questions": [
     {
       "question": "How much does video production cost in St. Johns County?",
-      "answer": "<p>Most event projects run from $1,200 to $9,500 plus. Event photography starts at $1,200 for a half day, a video day starts at $2,500, and combined photo and video coverage starts at $5,500, with a Rush option at $7,500 and multi-day Full Coverage from $9,500. Corporate and brand films are quoted to scope after a 15-minute call.</p>"
+      "answer": "<p>Most event projects run from $1,200 to $9,500 plus. Event photography starts at $1,200 for a half day, a video day starts at $2,500, and combined photo and video coverage starts at $5,500, with a Rush option at $7,500 and Multi-Day Event coverage from $9,500. Corporate and brand films are quoted to scope after a 15-minute call.</p>"
     },
     {
       "question": "What areas of St. Johns County do you serve?",
@@ -66,7 +66,7 @@
         "name": "How much does video production cost in St. Johns County?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most event projects run from $1,200 to $9,500 plus. Event photography starts at $1,200 for a half day, a video day starts at $2,500, and combined photo and video coverage starts at $5,500, with a Rush option at $7,500 and multi-day Full Coverage from $9,500. Corporate and brand films are quoted to scope after a 15-minute call."
+          "text": "Most event projects run from $1,200 to $9,500 plus. Event photography starts at $1,200 for a half day, a video day starts at $2,500, and combined photo and video coverage starts at $5,500, with a Rush option at $7,500 and Multi-Day Event coverage from $9,500. Corporate and brand films are quoted to scope after a 15-minute call."
         }
       },
       {

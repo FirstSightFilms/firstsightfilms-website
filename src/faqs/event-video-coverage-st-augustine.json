@@ -2,7 +2,7 @@
   "questions": [
     {
       "question": "How much does event coverage cost?",
-      "answer": "<p>Most event projects range from <strong>$1,200 to $9,500+</strong>, depending on how many cameras, how big the crew, and what you need delivered. The tiers above will get you close; the call gets you exact.</p>"
+      "answer": "<p>Most event investments range from <strong>$1,200 to $9,500+</strong>, depending on how many cameras, how big the crew, and what you need delivered. The tiers above will get you close; the call gets you exact.</p>"
     },
     {
       "question": "What do I actually get, and when?",
@@ -13,12 +13,16 @@
       "answer": "<p>Yes. We deliver same-day and next-day social cutdowns while your event is live. HMA Mortgage had a 30-second reel the next day.</p>"
     },
     {
-      "question": "Do you shoot photo and video at the same event?",
+      "question": "Do you do photo and video at the same event?",
       "answer": "<p>Yes. One team covers both, so you manage one vendor. At the 251st Marine Corps Birthday Ball, our crew of 5 ran two portrait stations alongside video.</p>"
     },
     {
       "question": "Can you capture keynotes, panels, and testimonials?",
-      "answer": "<p>Yes. Multi-camera coverage means we can capture full conference sessions, keynotes, and main-stage moments, and we regularly grab on-site testimonials and interviews while the energy's high. Tell us what you need and we'll build it into the quote.</p>"
+      "answer": "<p>Yes. Multi-camera coverage means we can capture full conference sessions, keynotes, and main-stage moments, and we regularly grab on-site testimonials and interviews during the event. Tell us what you need and we'll build it into the quote.</p>"
+    },
+    {
+      "question": "Do you cover multi-day corporate conferences?",
+      "answer": "<p>Yes. Recent multi-day work includes Burns &amp; McDonnell's 3-day executive forum at The Cloister at Sea Island, Florida Professional Photographers' 3-day Focus 2026 conference, and HMA Mortgage's 2-day sales rally at Embassy Suites St. Augustine Beach. At the Burns &amp; McDonnell forum, we recorded all 9 sessions and delivered them labeled by day and session title, with a 3-minute recap, 3 days after the forum.</p>"
     },
     {
       "question": "How do you make sure speaker audio is clean?",
@@ -38,7 +42,7 @@
     },
     {
       "question": "Can you provide a certificate of insurance for our venue?",
-      "answer": "<p>Yes. We carry $1 million in general liability insurance and can send a certificate of insurance for your venue ahead of the event — including naming the venue as additional insured if they require it.</p>"
+      "answer": "<p>Yes. We carry $1 million in general liability insurance and can send a certificate of insurance for your venue ahead of the event, and name the venue as additional insured if they require it.</p>"
     },
     {
       "question": "Can we use the footage in our ads and campaigns?",
@@ -46,11 +50,11 @@
     },
     {
       "question": "How far in advance should I book?",
-      "answer": "<p>The sooner the better — we take a limited number of event dates and the good ones go first, especially in season. If your event is soon, check the date now; we sometimes have room.</p>"
+      "answer": "<p>As early as you can. We take a limited number of event dates. If your event is soon, check the date now. We sometimes have room.</p>"
     },
     {
       "question": "What if something goes wrong with the gear?",
-      "answer": "<p>We bring backups for everything — cameras, audio, power, media. With multi-camera coverage, a single point of failure never costs you the moment. That redundancy is the reason live clients keep coming back.</p>"
+      "answer": "<p>We bring backups for everything: cameras, audio, power, media. With multi-camera coverage, a single point of failure never costs you the moment.</p>"
     },
     {
       "question": "What makes you different from a freelancer?",
@@ -58,7 +62,7 @@
     },
     {
       "question": "Do you cover college graduations and campus events?",
-      "answer": "<p>Yes. Graduation coverage is photography — Flagler College brings us in to photograph its commencement ceremonies. We don't film or livestream graduations, but we do provide full video coverage for campus conferences, speaker events, homecomings, and fundraising campaigns.</p>"
+      "answer": "<p>Yes. Graduation coverage is photography. Flagler College brings us in to photograph its commencement ceremonies. We don't film or livestream graduations, but we do provide full video coverage for campus conferences, speaker events, homecomings, and fundraising campaigns.</p>"
     }
   ],
   "schema": {
@@ -67,10 +71,10 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How much does event coverage cost in St. Augustine?",
+        "name": "How much does event coverage cost?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Most event projects range from $1,200 to $9,500+, depending on how many cameras, how big the crew, and what you need delivered. A 15-minute call gets you an exact quote for your event."
+          "text": "Most event investments range from $1,200 to $9,500+, depending on how many cameras, how big the crew, and what you need delivered. The tiers above will get you close; the call gets you exact."
         }
       },
       {
@@ -83,7 +87,7 @@
       },
       {
         "@type": "Question",
-        "name": "Can you deliver event video content during the event, not just after?",
+        "name": "Can you deliver content during the event, not just after?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. We deliver same-day and next-day social cutdowns while your event is live. HMA Mortgage had a 30-second reel the next day."
@@ -91,7 +95,7 @@
       },
       {
         "@type": "Question",
-        "name": "Do you shoot photo and video at the same event in St. Augustine?",
+        "name": "Do you do photo and video at the same event?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. One team covers both, so you manage one vendor. At the 251st Marine Corps Birthday Ball, our crew of 5 ran two portrait stations alongside video."
@@ -102,12 +106,20 @@
         "name": "Can you capture keynotes, panels, and testimonials?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Multi-camera coverage lets us capture full conference sessions and main-stage moments, and we regularly grab on-site testimonials and interviews while the energy is high."
+          "text": "Yes. Multi-camera coverage means we can capture full conference sessions, keynotes, and main-stage moments, and we regularly grab on-site testimonials and interviews during the event. Tell us what you need and we'll build it into the quote."
         }
       },
       {
         "@type": "Question",
-        "name": "How do you make sure speaker audio is clean for event video?",
+        "name": "Do you cover multi-day corporate conferences?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Recent multi-day work includes Burns & McDonnell's 3-day executive forum at The Cloister at Sea Island, Florida Professional Photographers' 3-day Focus 2026 conference, and HMA Mortgage's 2-day sales rally at Embassy Suites St. Augustine Beach. At the Burns & McDonnell forum, we recorded all 9 sessions and delivered them labeled by day and session title, with a 3-minute recap, 3 days after the forum."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How do you make sure speaker audio is clean?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "We record a direct feed from the venue's audio board, with backup sources and lav mics when needed. At Burns & McDonnell's forum, all 9 sessions used the AV team's board audio."
@@ -115,7 +127,7 @@
       },
       {
         "@type": "Question",
-        "name": "Can you get aerial / drone footage of our event in St. Augustine?",
+        "name": "Can you get aerial / drone footage of our event?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Sometimes, depending on location and FAA rules. Aerial b-roll of the area may be included at no cost. Live drone coverage during the event is a quoted add-on."
@@ -131,7 +143,7 @@
       },
       {
         "@type": "Question",
-        "name": "Do you travel outside St. Augustine for event coverage?",
+        "name": "Do you travel outside St. Augustine?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. We cover Northeast Florida and travel for the right project, from Sea Island, Georgia to the Orlando area. Travel is built into the quote."
@@ -139,15 +151,15 @@
       },
       {
         "@type": "Question",
-        "name": "Do you provide a certificate of insurance for event venues in St. Augustine?",
+        "name": "Can you provide a certificate of insurance for our venue?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. We carry $1 million in general liability insurance and can send a certificate of insurance for your venue ahead of the event — including naming the venue as additional insured if they require it."
+          "text": "Yes. We carry $1 million in general liability insurance and can send a certificate of insurance for your venue ahead of the event, and name the venue as additional insured if they require it."
         }
       },
       {
         "@type": "Question",
-        "name": "Can we use the event video footage in our ads and campaigns?",
+        "name": "Can we use the footage in our ads and campaigns?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Yes. You get a perpetual license for web, social and paid ads. The Consulate General of Ireland ran our reel as a paid campaign. We keep ownership, deliver finished pieces and archive raw files for three years."
@@ -155,10 +167,10 @@
       },
       {
         "@type": "Question",
-        "name": "How far in advance should I book event coverage?",
+        "name": "How far in advance should I book?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "The sooner the better. We take a limited number of event dates and they fill quickly, especially in season. If your event is soon, check the date now — we sometimes have room."
+          "text": "As early as you can. We take a limited number of event dates. If your event is soon, check the date now. We sometimes have room."
         }
       },
       {
@@ -166,12 +178,12 @@
         "name": "What if something goes wrong with the gear?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "We bring backups for everything — cameras, audio, power, media. With multi-camera coverage, a single point of failure never costs you the moment."
+          "text": "We bring backups for everything: cameras, audio, power, media. With multi-camera coverage, a single point of failure never costs you the moment."
         }
       },
       {
         "@type": "Question",
-        "name": "What makes First Sight Films different from a freelancer?",
+        "name": "What makes you different from a freelancer?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Nearly 10 years of live-event experience, and coverage planned around your agenda. Clients include Blount Island Command (U.S. Marine Corps), Burns & McDonnell and the Consulate General of Ireland."
@@ -182,7 +194,7 @@
         "name": "Do you cover college graduations and campus events?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Yes. Graduation coverage is photography — Flagler College brings us in to photograph its commencement ceremonies. We don't film or livestream graduations, but we do provide full video coverage for campus conferences, speaker events, homecomings, and fundraising campaigns."
+          "text": "Yes. Graduation coverage is photography. Flagler College brings us in to photograph its commencement ceremonies. We don't film or livestream graduations, but we do provide full video coverage for campus conferences, speaker events, homecomings, and fundraising campaigns."
         }
       }
     ]

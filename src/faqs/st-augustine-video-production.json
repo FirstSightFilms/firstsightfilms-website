@@ -11,11 +11,11 @@
     },
     {
       "question": "How much does video production cost?",
-      "answer": "<p>Event photo starts at $1,200 and a video day at $2,500. Our Event Story package — a 2-person photo and video crew — is $5,500, with a 7-business-day Rush at $7,500, and multi-camera multi-day Full Coverage from $9,500. Every project includes up to three rounds of revisions.</p>"
+      "answer": "<p>Event photo starts at $1,200 and a video day at $2,500. Our Event Story package — a 2-person photo and video crew — is $5,500, with a 7-business-day Rush at $7,500, and multi-camera Multi-Day Event coverage from $9,500. Every project includes up to three rounds of revisions.</p>"
     },
     {
       "question": "How fast do we get the finished video?",
-      "answer": "<p>A short social recap (20–30 seconds) comes within 72 hours. Full films are delivered by package — 2–3 weeks for an Event Story, 3–4 weeks for Full Coverage, or 7 business days on the Rush tier.</p>"
+      "answer": "<p>A short social recap (20–30 seconds) comes within 72 hours. Full films are delivered by package — 2–3 weeks for an Event Story, 3–4 weeks for a Multi-Day Event, or 7 business days on the Rush tier.</p>"
     },
     {
       "question": "Do you shoot both photo and video?",
@@ -83,7 +83,7 @@
         "name": "How much does video production cost?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Event photo starts at $1,200 and a video day at $2,500. Our Event Story package — a 2-person photo and video crew — is $5,500, with a 7-business-day Rush at $7,500, and multi-camera multi-day Full Coverage from $9,500. Every project includes up to three rounds of revisions."
+          "text": "Event photo starts at $1,200 and a video day at $2,500. Our Event Story package — a 2-person photo and video crew — is $5,500, with a 7-business-day Rush at $7,500, and multi-camera Multi-Day Event coverage from $9,500. Every project includes up to three rounds of revisions."
         }
       },
       {
@@ -91,7 +91,7 @@
         "name": "How fast do we get the finished video?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "A short social recap (20–30 seconds) comes within 72 hours. Full films are delivered by package — 2–3 weeks for an Event Story, 3–4 weeks for Full Coverage, or 7 business days on the Rush tier."
+          "text": "A short social recap (20–30 seconds) comes within 72 hours. Full films are delivered by package — 2–3 weeks for an Event Story, 3–4 weeks for a Multi-Day Event, or 7 business days on the Rush tier."
         }
       },
       {
