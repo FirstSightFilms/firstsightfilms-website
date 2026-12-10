@@ -1,7 +1,7 @@
 {
   "questions": [
     {
-      "question": "How much does event coverage cost?",
+      "question": "How much does event videography cost?",
       "answer": "<p>Most event investments range from <strong>$1,200 to $9,500+</strong>, depending on how many cameras, how big the crew, and what you need delivered. The tiers above will get you close; the call gets you exact.</p>"
     },
     {
@@ -57,7 +57,7 @@
       "answer": "<p>We bring backups for everything: cameras, audio, power, media. With multi-camera coverage, a single point of failure never costs you the moment.</p>"
     },
     {
-      "question": "What makes you different from a freelancer?",
+      "question": "What makes First Sight Films different from a freelance videographer?",
       "answer": "<p>Nearly 10 years of live-event experience, and coverage planned around your agenda. Clients include Blount Island Command (U.S. Marine Corps), Burns &amp; McDonnell and the Consulate General of Ireland.</p>"
     },
     {
@@ -71,7 +71,7 @@
     "mainEntity": [
       {
         "@type": "Question",
-        "name": "How much does event coverage cost?",
+        "name": "How much does event videography cost?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Most event investments range from $1,200 to $9,500+, depending on how many cameras, how big the crew, and what you need delivered. The tiers above will get you close; the call gets you exact."
@@ -183,7 +183,7 @@
       },
       {
         "@type": "Question",
-        "name": "What makes you different from a freelancer?",
+        "name": "What makes First Sight Films different from a freelance videographer?",
         "acceptedAnswer": {
           "@type": "Answer",
           "text": "Nearly 10 years of live-event experience, and coverage planned around your agenda. Clients include Blount Island Command (U.S. Marine Corps), Burns & McDonnell and the Consulate General of Ireland."
